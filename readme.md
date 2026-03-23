@@ -17,4 +17,6 @@ Curated list of awesome Financial APIs (free and paid) to get the variety of liv
 
 * [Intrinio](https://intrinio.com/) - A new standard for financial data. Power your analysis with cutting-edge financial data and tools built for businesses
 
-* [Quandl](https://www.quandl.com/) - The premier source for financial, economic, and alternative datasets, serving investment professionals. 
+* [Quandl](https://www.quandl.com/) - The premier source for financial, economic, and alternative datasets, serving investment professionals.
+
+* [KeepRule](https://keeprule.com) - Free API for investment principles and quotes from Warren Buffett, Charlie Munger, and other legendary investors. Returns curated wisdom organized by categories and scenarios. [API Docs](https://github.com/henu-wang/keeprule-api)
