@@ -17,4 +17,6 @@ Curated list of awesome Financial APIs (free and paid) to get the variety of liv
 
 * [Intrinio](https://intrinio.com/) - A new standard for financial data. Power your analysis with cutting-edge financial data and tools built for businesses
 
-* [Quandl](https://www.quandl.com/) - The premier source for financial, economic, and alternative datasets, serving investment professionals. 
+* [Quandl](https://www.quandl.com/) - The premier source for financial, economic, and alternative datasets, serving investment professionals.
+
+* [FinancialData.Net](https://financialdata.net/) - Stock market data, financial statements and ratios, insider trading data, sustainability data, earnings releases, and much more.
