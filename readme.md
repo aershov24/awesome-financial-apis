@@ -17,4 +17,6 @@ Curated list of awesome Financial APIs (free and paid) to get the variety of liv
 
 * [Intrinio](https://intrinio.com/) - A new standard for financial data. Power your analysis with cutting-edge financial data and tools built for businesses
 
-* [Quandl](https://www.quandl.com/) - The premier source for financial, economic, and alternative datasets, serving investment professionals. 
+* [Quandl](https://www.quandl.com/) - The premier source for financial, economic, and alternative datasets, serving investment professionals.
+
+* [AgentServices](https://agentservices.to) - 54 services / 97 endpoints for crypto and market data: prices, OHLCV, DeFi yields, technical indicators, DEX swap quotes, prediction markets, trending tokens, gas tracker, news, social sentiment, on-chain analytics, FX rates. Pay-per-call via x402 (USDC on Base). Also available as remote MCP server with 37 tools.
